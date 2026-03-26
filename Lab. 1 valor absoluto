@@ -1,0 +1,27 @@
+#include<iostream>
+#include<string>
+using namespace std;
+
+ void valorAbs (int &x){
+	if(x >= 0){
+		cout<<x<<endl;
+	}else{
+		cout<<-x<<endl;
+	}
+}
+
+
+
+
+int main () {
+	int x;
+	cout<<"Digite un numero: "<<endl;
+	cin>>x;
+	cout<<"Su numero es "<<x<<" y su valor absoluto es ";
+	valorAbs(x);
+	
+	
+	
+	return 0;
+}
+
